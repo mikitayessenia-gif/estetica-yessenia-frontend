@@ -3,7 +3,7 @@
   "tratamientos": [
     {
       "id": "TRAT-001",
-      "nombre": "Limpieza Facial Profunda Primaveral ( todos nuestros tratamientos se trabaja rostro, cuello, escote y manos) Exfoliación, microdermoabrasión, extracciones, alta frecuencia, serums, máscara coreana, pequeño masaje facial,cuello y hombros termina con protector solar.",
+      "nombre": "Limpieza Facial Profunda verano ( todos nuestros tratamientos se trabaja rostro, cuello, escote y manos) Exfoliación, microdermoabrasión, extracciones, alta frecuencia, serums, máscara coreana, pequeño masaje facial,cuello y hombros termina con protector solar.",
       "precio": 45000,
       "duracionFilas": 1,
       "duracionTexto": "2 horas",
@@ -18,7 +18,7 @@
     },
     {
       "id": "TRAT-002",
-      "nombre": "Renovación Primaveral. Tratamiento preventivo envejecimiento prematuro o arrugas existente)  trabajo rostro, cuello y escote  ,de regalo la exfoliación de manos y nutrición.  Es un tratamiento completo de dos horas.  Se arma  protocolo según necesidad de cada piel.",
+      "nombre": "Renovación verano. Tratamiento preventivo envejecimiento prematuro o arrugas existente)  trabajo rostro, cuello y escote  ,de regalo la exfoliación de manos y nutrición.  Es un tratamiento completo de dos horas.  Se arma  protocolo según necesidad de cada piel.",
       "precio": 50000,
       "duracionFilas": 1,
       "duracionTexto": "2 horas",
@@ -213,7 +213,7 @@
     },
     {
       "id": "TRAT-016",
-      "nombre": "LIMPIEZA ESPALDA PROFUNDA + PEELING MÉDICO  para mejorar acne, manchas, foliculitis, etc . Dos hs la sesión.",
+      "nombre": "LIMPIEZA ESPALDA PROFUNDA + PEELING MÉDICO VERANO  para mejorar acne, manchas, foliculitis, etc . Dos hs la sesión.",
       "precio": 55000,
       "duracionFilas": 1,
       "duracionTexto": "2 horas",
@@ -229,7 +229,7 @@
     {
       "id": "TRAT-017",
       "nombre": "Drenaje linfático manual corporal para mujeres.  “No se trata solamente de trabajar el tejido: también debemos acompañar la circulación linfática. Por eso, en determinados tratamientos corporales, el drenaje linfático manual puede ser un complemento importante.”",
-      "precio": 55000,
+      "precio": 60000,
       "duracionFilas": 1,
       "duracionTexto": "2 horas",
       "linkSena": "",
@@ -584,5 +584,5 @@
     "Admin_Email_Notificacion_Recordatorios": 0
   },
   "warnings": [],
-  "generatedAt": "2026-12-21T09:33:45.181Z"
+  "generatedAt": "2026-12-21T21:33:44.338Z"
 }
