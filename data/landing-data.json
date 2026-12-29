@@ -4,7 +4,7 @@
     {
       "id": "TRAT-001",
       "nombre": "Limpieza Facial Profunda verano ( todos nuestros tratamientos se trabaja rostro, cuello, escote y manos) Exfoliación, microdermoabrasión, extracciones, alta frecuencia, serums, máscara coreana, pequeño masaje facial,cuello y hombros termina con protector solar.",
-      "precio": 45000,
+      "precio": 50000,
       "duracionFilas": 1,
       "duracionTexto": "2 horas",
       "linkSena": "",
@@ -49,7 +49,7 @@
     {
       "id": "TRAT-004",
       "nombre": "Tratamiento facial 3 en 1 – Longevidad cutánea. RenovadorcelularPrimaveral+ radiofrecuencia + Dermapen con Exosomas,PDRN o principios activos médicos de mesoterapia+ Cabina LED  + máscara  niacinamida, pantenol o centella asiática coreana + protector solar. ( Rostro, Cuello y Escote, de regalo exfoliación de manos y nutrición.",
-      "precio": 50000,
+      "precio": 55000,
       "duracionFilas": 1,
       "duracionTexto": "2 horas",
       "linkSena": "",
@@ -79,7 +79,7 @@
     {
       "id": "TRAT-006",
       "nombre": "Primavera Revitalizante. Limpieza Facial Profunda / Radiofrecuencia  lifting+ máscara coreana + masaje facial 10'( Rostro, Cuello y Escote) todos nuestros tratamientos se trabaja rostro, cuello, escote y manos.  Dos hs para vos ♡",
-      "precio": 50000,
+      "precio": 55000,
       "duracionFilas": 1,
       "duracionTexto": "2 horas",
       "linkSena": "",
@@ -169,7 +169,7 @@
     {
       "id": "TRAT-013",
       "nombre": "Tratamiento para Manchas  Foliculitis y Pelos Encarnados. Zonas íntima o otras zonas ( dos zonas pequeñas ejemplo pelvis completa + axilas. O  pelvis y glúteos)",
-      "precio": 50000,
+      "precio": 60000,
       "duracionFilas": 1,
       "duracionTexto": "2 horas",
       "linkSena": "",
@@ -584,5 +584,5 @@
     "Admin_Email_Notificacion_Recordatorios": 0
   },
   "warnings": [],
-  "generatedAt": "2026-12-29T09:33:43.106Z"
+  "generatedAt": "2026-12-29T15:33:43.303Z"
 }
